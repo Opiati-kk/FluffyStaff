@@ -1,0 +1,20 @@
+# Пункты каталога Москвы в порядке из пользовательского примера.
+MOSCOW_DISTRICTS = {
+    "central": "Центральный",
+    "zelenograd": "Зеленоградский",
+    "troitsky": "Троицкий",
+    "novomoskovsky": "Новомосковский",
+    "krylatskoe": "Крылатское",
+    "kuntsevo": "Кунцево",
+    "voykovskiy": "Войковский",
+    "khovrino": "Ховрино",
+    "sokol_niki": "Сокольники",
+    "chertanovo": "Чертаново",
+    "khamovniki": "Хамовники",
+    "nekrasovka": "Некрасовка",
+    "lyublino": "Люблино",
+    "kommunarka": "Коммунарка",
+    "koptevo": "Коптево",
+    "mar_ino": "Марьино",
+    "mitino": "Митино",
+}
